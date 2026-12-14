@@ -1,0 +1,6 @@
+{
+  "name": "Heart to Heart",
+  "description": "A romantic turn-based couples quiz game with masked 3D cards, four interactive question types, animated heart meters, and celebratory particle effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
